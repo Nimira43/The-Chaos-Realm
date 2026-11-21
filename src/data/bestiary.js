@@ -565,55 +565,6 @@ export const BESTIARY = [
     ]
   },
   {
-    "name": "Cipactli",
-    "slug": "cipactli",
-    "section": "Good",
-    "tagline": "The River Titans",
-    "body": [
-      "Lurking within the great rivers, swamps and waterways of the Chaos Realm are the Cipactli, enormous reptilian creatures renowned for their immense strength and fearsome presence. Resembling gigantic crocodiles, these ancient beasts are among the most powerful aquatic creatures in existence.",
-      "The Cipactli is a living mountain of scales and muscle. Its armoured hide is capable of withstanding tremendous punishment, while its powerful jaws can crush bone and splinter timber with frightening ease. Many river vessels have learned to fear the sight of a Cipactli surfacing nearby.",
-      "Despite their terrifying appearance, Cipactli are not evil creatures. They possess no desire for conquest, cruelty or domination. Unlike the Manticore, which hunts for pleasure, or the Demon, which exists for destruction, the Cipactli follows only its instincts and its own path.",
-      "Unfortunately for everything else, that path often leads straight through them.",
-      "Cipactli are notoriously aggressive when challenged or obstructed. They react to intrusions with overwhelming force, attacking creatures, boats and even large beasts that venture too close. Most scholars believe this behaviour stems from their fiercely territorial nature rather than genuine malice.",
-      "Their immense size makes them the undisputed rulers of many waterways. Few creatures willingly confront a mature Cipactli, and even powerful predators think carefully before entering waters known to be part of its domain.",
-      "Although best known as aquatic hunters, Cipactli are surprisingly capable on land for short periods. Their muscular limbs allow them to drag their enormous bodies across riverbanks and marshes when necessary, making them difficult to escape once they become aggressive.",
-      "Unlike many predators, Cipactli do not rely upon speed or cunning. Their strength, endurance and sheer physical presence are usually enough. They advance steadily, confident that few creatures can stop them.",
-      "Because of their solitary nature, Cipactli are rarely encountered in groups. Each beast claims vast territories and defends them fiercely against rivals. Battles between mature Cipactli are rare but spectacular, sometimes reshaping stretches of river through their violence.",
-      "Throughout the Chaos Realm, travellers learn an important lesson when crossing waterways:",
-      "The river may belong to the kingdom.",
-      "The Cipactli disagrees."
-    ],
-    "quick": {
-      "alignment": "Neutral",
-      "temperament": "Aggressive, Territorial, Unstoppable",
-      "role": "Apex Aquatic Beast, River Guardian",
-      "strengths": "Immense strength, armoured hide, powerful jaws, endurance",
-      "weaknesses": "Limited intelligence, highly territorial, predictable behaviour",
-      "allies": "None by preference",
-      "enemies": "Any creature that threatens its territory"
-    },
-    "keywords": [
-      "Powerful",
-      "Crocodilian",
-      "Massive",
-      "Territorial",
-      "Tough",
-      "Aquatic",
-      "Fearsome",
-      "Aggressive",
-      "Ancient",
-      "Relentless"
-    ],
-    "keywordsDrafted": false,
-    "hero": "/bestiary/scene-centaur.webp",
-    "thumb": "/bestiary/t-cipactli.webp",
-    "scene": true,
-    "shownWith": [
-      "centaur",
-      "giant-eagle"
-    ]
-  },
-  {
     "name": "Troll",
     "slug": "troll",
     "section": "Neutral",
@@ -797,9 +748,58 @@ export const BESTIARY = [
     ]
   },
   {
+    "name": "Cipactli",
+    "slug": "cipactli",
+    "section": "Neutral",
+    "tagline": "The River Titans",
+    "body": [
+      "Lurking within the great rivers, swamps and waterways of the Chaos Realm are the Cipactli, enormous reptilian creatures renowned for their immense strength and fearsome presence. Resembling gigantic crocodiles, these ancient beasts are among the most powerful aquatic creatures in existence.",
+      "The Cipactli is a living mountain of scales and muscle. Its armoured hide is capable of withstanding tremendous punishment, while its powerful jaws can crush bone and splinter timber with frightening ease. Many river vessels have learned to fear the sight of a Cipactli surfacing nearby.",
+      "Despite their terrifying appearance, Cipactli are not evil creatures. They possess no desire for conquest, cruelty or domination. Unlike the Manticore, which hunts for pleasure, or the Demon, which exists for destruction, the Cipactli follows only its instincts and its own path.",
+      "Unfortunately for everything else, that path often leads straight through them.",
+      "Cipactli are notoriously aggressive when challenged or obstructed. They react to intrusions with overwhelming force, attacking creatures, boats and even large beasts that venture too close. Most scholars believe this behaviour stems from their fiercely territorial nature rather than genuine malice.",
+      "Their immense size makes them the undisputed rulers of many waterways. Few creatures willingly confront a mature Cipactli, and even powerful predators think carefully before entering waters known to be part of its domain.",
+      "Although best known as aquatic hunters, Cipactli are surprisingly capable on land for short periods. Their muscular limbs allow them to drag their enormous bodies across riverbanks and marshes when necessary, making them difficult to escape once they become aggressive.",
+      "Unlike many predators, Cipactli do not rely upon speed or cunning. Their strength, endurance and sheer physical presence are usually enough. They advance steadily, confident that few creatures can stop them.",
+      "Because of their solitary nature, Cipactli are rarely encountered in groups. Each beast claims vast territories and defends them fiercely against rivals. Battles between mature Cipactli are rare but spectacular, sometimes reshaping stretches of river through their violence.",
+      "Throughout the Chaos Realm, travellers learn an important lesson when crossing waterways:",
+      "The river may belong to the kingdom.",
+      "The Cipactli disagrees."
+    ],
+    "quick": {
+      "alignment": "Neutral",
+      "temperament": "Aggressive, Territorial, Unstoppable",
+      "role": "Apex Aquatic Beast, River Guardian",
+      "strengths": "Immense strength, armoured hide, powerful jaws, endurance",
+      "weaknesses": "Limited intelligence, highly territorial, predictable behaviour",
+      "allies": "None by preference",
+      "enemies": "Any creature that threatens its territory"
+    },
+    "keywords": [
+      "Powerful",
+      "Crocodilian",
+      "Massive",
+      "Territorial",
+      "Tough",
+      "Aquatic",
+      "Fearsome",
+      "Aggressive",
+      "Ancient",
+      "Relentless"
+    ],
+    "keywordsDrafted": false,
+    "hero": "/bestiary/scene-centaur.webp",
+    "thumb": "/bestiary/t-cipactli.webp",
+    "scene": true,
+    "shownWith": [
+      "centaur",
+      "giant-eagle"
+    ]
+  },
+  {
     "name": "Yeti",
     "slug": "yeti",
-    "section": "Evil",
+    "section": "Neutral",
     "tagline": "The Silent Watchers of the Frozen Wilds",
     "body": [
       "Far beyond the reaches of civilisation, among snow-covered mountains and frozen wilderness, dwell the Yetis. Reclusive, distrustful and fiercely independent, they are among the most elusive creatures in the Chaos Realm.",
@@ -845,6 +845,55 @@ export const BESTIARY = [
     "shownWith": [
       "manticore",
       "chimera"
+    ]
+  },
+  {
+    "name": "Giant Spider",
+    "slug": "giant-spider",
+    "section": "Neutral",
+    "tagline": "The Silent Hunters",
+    "body": [
+      "Hidden within forests, caves, ruins and forgotten corners of the Chaos Realm lurk the Giant Spiders. Feared by travellers and adventurers alike, these enormous arachnids are renowned for their resilience, patience and sudden bursts of aggression.",
+      "At first glance, a Giant Spider appears to be little more than a larger version of its smaller relatives. Closer inspection quickly reveals a far more formidable creature. Thick chitinous armour protects much of its body, while powerful legs allow it to move with surprising speed despite its size.",
+      "This natural armour makes Giant Spiders exceptionally difficult to kill. Blades glance from their hardened exoskeletons, arrows become lodged within their thick bodies and wounds that would cripple many creatures often fail to stop them.",
+      "Unlike many predators, Giant Spiders are naturally patient hunters. They are content to remain motionless for hours, or even days, waiting for the perfect opportunity to strike. Their ability to blend into dark environments has caught countless adventurers unaware.",
+      "Despite their fearsome reputation, Giant Spiders are not inherently evil creatures. They do not seek conquest or spread suffering for pleasure. Most simply wish to hunt, survive and defend their territory.",
+      "However, provoking a Giant Spider is often a grave mistake.",
+      "When threatened, their calm demeanour disappears instantly. A Giant Spider becomes astonishingly aggressive, attacking with speed and ferocity that few expect. Once enraged, they pursue threats relentlessly until they are eliminated or driven away.",
+      "Many Giant Spiders construct vast webs throughout caves, forests and ruins. These webs serve both as traps and warning systems, allowing the creature to detect disturbances across surprisingly large areas.",
+      "Because of their territorial nature, encounters with Giant Spiders often occur when unwary travellers wander too close to a lair. Those who respect the creature's territory can sometimes avoid conflict entirely. Those who do not often learn why so many tales about Giant Spiders end badly.",
+      "Throughout the Chaos Realm, Giant Spiders are regarded with caution and respect. They are neither villains nor monsters driven by malice.",
+      "They are predators.",
+      "And predators do not appreciate being disturbed."
+    ],
+    "quick": {
+      "alignment": "Neutral",
+      "temperament": "Patient, Territorial, Aggressive When Provoked",
+      "role": "Predator, Ambush Hunter",
+      "strengths": "Tough exoskeleton, patience, web-building, ambush tactics, resilience",
+      "weaknesses": "Solitary nature, territorial behaviour, reliance on prepared hunting grounds",
+      "allies": "None",
+      "enemies": "Any creature foolish enough to invade its lair"
+    },
+    "keywords": [
+      "Tough",
+      "Aggressive",
+      "Patient",
+      "Territorial",
+      "Resilient",
+      "Predatory",
+      "Silent",
+      "Fearsome",
+      "Ambush Hunter",
+      "Dangerous"
+    ],
+    "keywordsDrafted": false,
+    "hero": "/bestiary/scene-spider.webp",
+    "thumb": "/bestiary/t-giant-spider.webp",
+    "scene": true,
+    "shownWith": [
+      "zombie",
+      "spectre"
     ]
   },
   {
@@ -948,55 +997,6 @@ export const BESTIARY = [
     "shownWith": [
       "yeti",
       "manticore"
-    ]
-  },
-  {
-    "name": "Giant Spider",
-    "slug": "giant-spider",
-    "section": "Evil",
-    "tagline": "The Silent Hunters",
-    "body": [
-      "Hidden within forests, caves, ruins and forgotten corners of the Chaos Realm lurk the Giant Spiders. Feared by travellers and adventurers alike, these enormous arachnids are renowned for their resilience, patience and sudden bursts of aggression.",
-      "At first glance, a Giant Spider appears to be little more than a larger version of its smaller relatives. Closer inspection quickly reveals a far more formidable creature. Thick chitinous armour protects much of its body, while powerful legs allow it to move with surprising speed despite its size.",
-      "This natural armour makes Giant Spiders exceptionally difficult to kill. Blades glance from their hardened exoskeletons, arrows become lodged within their thick bodies and wounds that would cripple many creatures often fail to stop them.",
-      "Unlike many predators, Giant Spiders are naturally patient hunters. They are content to remain motionless for hours, or even days, waiting for the perfect opportunity to strike. Their ability to blend into dark environments has caught countless adventurers unaware.",
-      "Despite their fearsome reputation, Giant Spiders are not inherently evil creatures. They do not seek conquest or spread suffering for pleasure. Most simply wish to hunt, survive and defend their territory.",
-      "However, provoking a Giant Spider is often a grave mistake.",
-      "When threatened, their calm demeanour disappears instantly. A Giant Spider becomes astonishingly aggressive, attacking with speed and ferocity that few expect. Once enraged, they pursue threats relentlessly until they are eliminated or driven away.",
-      "Many Giant Spiders construct vast webs throughout caves, forests and ruins. These webs serve both as traps and warning systems, allowing the creature to detect disturbances across surprisingly large areas.",
-      "Because of their territorial nature, encounters with Giant Spiders often occur when unwary travellers wander too close to a lair. Those who respect the creature's territory can sometimes avoid conflict entirely. Those who do not often learn why so many tales about Giant Spiders end badly.",
-      "Throughout the Chaos Realm, Giant Spiders are regarded with caution and respect. They are neither villains nor monsters driven by malice.",
-      "They are predators.",
-      "And predators do not appreciate being disturbed."
-    ],
-    "quick": {
-      "alignment": "Neutral",
-      "temperament": "Patient, Territorial, Aggressive When Provoked",
-      "role": "Predator, Ambush Hunter",
-      "strengths": "Tough exoskeleton, patience, web-building, ambush tactics, resilience",
-      "weaknesses": "Solitary nature, territorial behaviour, reliance on prepared hunting grounds",
-      "allies": "None",
-      "enemies": "Any creature foolish enough to invade its lair"
-    },
-    "keywords": [
-      "Tough",
-      "Aggressive",
-      "Patient",
-      "Territorial",
-      "Resilient",
-      "Predatory",
-      "Silent",
-      "Fearsome",
-      "Ambush Hunter",
-      "Dangerous"
-    ],
-    "keywordsDrafted": false,
-    "hero": "/bestiary/scene-spider.webp",
-    "thumb": "/bestiary/t-giant-spider.webp",
-    "scene": true,
-    "shownWith": [
-      "zombie",
-      "spectre"
     ]
   },
   {
